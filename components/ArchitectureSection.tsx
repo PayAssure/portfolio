@@ -1,14 +1,14 @@
 export default function ArchitectureSection() {
   const layers = [
     {
-      name: 'Layer 3: Supply Chain Finance',
-      description: 'Working capital powered by verified transaction data',
+      name: 'Layer 3: Supplier Settlement',
+      description: 'Settlement from the NCBA Trust to the supplier',
       icon: '💰',
       color: 'bg-amber-50 border-amber-200',
     },
     {
-      name: 'Layer 2: Daily Float Management',
-      description: 'Real-time cash positioning and optimization',
+      name: 'Layer 2: Trust Account',
+      description: 'Funds held separately in the designated Trust',
       icon: '📊',
       color: 'bg-blue-50 border-blue-200',
     },
@@ -21,24 +21,24 @@ export default function ArchitectureSection() {
   ]
 
   return (
-    <section id="architecture" className="w-full py-5">
-      <div className="w-full space-y-4 mb-8">
-        <p className="text-sm uppercase tracking-[0.32em] text-blue-600 font-semibold">3-Layer Foundation</p>
-        <h2 className="text-4xl lg:text-5xl font-bold text-slate-950">Enterprise Architecture</h2>
-        <p className="text-lg text-gray-600 max-w-2xl">PayAssure's 3-layer architecture handles instant settlements, daily float, and supply chain financing.</p>
+    <section id="architecture" className="w-full rounded-[2rem] border border-slate-200 bg-gradient-to-br from-slate-50/80 to-white p-5 shadow-sm sm:p-8 lg:p-10">
+      <div className="w-full max-w-3xl space-y-4 mb-8">
+        <p className="text-xs font-semibold uppercase tracking-[0.24em] text-blue-700 sm:text-sm sm:tracking-[0.28em]">3-Layer Foundation</p>
+        <h2 className="text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl lg:text-4xl sm:text-5xl">Enterprise Architecture</h2>
+        <p className="max-w-2xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">The payment flow covers M-Pesa collection, Trust holding, and supplier settlement.</p>
       </div>
 
       <div className="space-y-4">
         {layers.map((layer, index) => (
           <div
             key={layer.name}
-            className={`rounded-2xl border-2 p-8 shadow-lg transition hover:shadow-xl transform hover:-translate-y-1 ${layer.color}`}
+            className={`rounded-2xl border p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:shadow-md sm:p-7 ${layer.color}`}
             style={{ animationDelay: `${index * 100}ms` }}
           >
-            <div className="flex items-start gap-6">
+            <div className="flex items-start gap-4 sm:gap-6">
               <div className="text-5xl">{layer.icon}</div>
               <div className="flex-1">
-                <h3 className="text-2xl font-bold text-slate-950">{layer.name}</h3>
+                <h3 className="text-xl font-bold text-slate-950 sm:text-2xl">{layer.name}</h3>
                 <p className="text-gray-600 mt-2">{layer.description}</p>
               </div>
             </div>

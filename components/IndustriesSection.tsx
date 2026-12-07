@@ -1,10 +1,10 @@
 const industries = [
-  { title: 'Retail', description: 'Supermarkets and merchants' },
-  { title: 'Pharmacies', description: 'Medicine supply chains' },
-  { title: 'FMCG', description: 'Manufacturers and distributors' },
-  { title: 'Hospitality', description: 'Hotels and food businesses' },
-  { title: 'Healthcare', description: 'Hospitals and clinics' },
-  { title: 'Wholesale Distribution', description: 'Multi-branch operations' },
+  { title: 'Retail', description: 'Dukas collecting M-Pesa payments' },
+  { title: 'Pharmacies', description: 'Suppliers requiring payment proof' },
+  { title: 'FMCG', description: 'Suppliers serving multiple dukas' },
+  { title: 'Hospitality', description: 'Dukas settling supplier collections' },
+  { title: 'Healthcare', description: 'Business payments requiring visibility' },
+  { title: 'Wholesale Distribution', description: 'Suppliers tracking daily deliveries' },
 ]
 
 export default function IndustriesSection() {
@@ -13,8 +13,8 @@ export default function IndustriesSection() {
       <div className="rounded-3xl border border-slate-200 bg-white p-8 shadow-sm">
         <div className="space-y-4 pb-8 border-b border-slate-200">
           <p className="text-sm uppercase tracking-[0.3em] text-blue-600 font-semibold">Industries</p>
-          <h2 className="text-4xl font-bold text-slate-950">Built for every supply chain</h2>
-          <p className="text-gray-600 max-w-3xl">From supermarkets to hospitals, PayAssure supports industries that need fast payment flow, inventory visibility, and trusted financing.</p>
+          <h2 className="text-4xl font-bold text-slate-950">Built for suppliers and dukas</h2>
+          <p className="text-gray-600 max-w-3xl">Pilot 1 focuses on suppliers and the dukas they deliver to in Kilifi.</p>
         </div>
 
         <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">

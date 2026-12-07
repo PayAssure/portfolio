@@ -105,8 +105,8 @@ export default function SavingsCalculator() {
       <div className="w-full mx-auto">
         <div className="mb-6">
           <p className="text-sm uppercase tracking-[0.3em] text-blue-600 font-semibold">Settlement Savings Calculator</p>
-          <h2 className="mt-2 text-2xl font-bold text-slate-950">Estimate PayAssure savings for your business</h2>
-          <p className="mt-2 text-sm text-slate-600">Enter a few numbers to see an illustrative, conservative estimate of time and operational savings. These estimates are for illustration only and may vary by business.</p>
+          <h2 className="mt-2 text-2xl font-bold text-slate-950">Estimate operational payment savings</h2>
+          <p className="mt-2 text-sm text-slate-600">Enter collection and reconciliation estimates for an illustrative view of time and processing savings. This calculator does not estimate loans or credit.</p>
         </div>
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -133,27 +133,27 @@ export default function SavingsCalculator() {
 
         <div className="grid gap-4 sm:grid-cols-2 mt-4">
           <label className="space-y-2 text-sm">
-            <span className="font-semibold text-slate-600">Monthly Credit Sales (KES)</span>
+            <span className="font-semibold text-slate-600">Average Number of Duka Payments / Month</span>
             <input value={monthlyCreditSales} onChange={(e) => setMonthlyCreditSales(e.target.value)} className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-slate-900 placeholder-slate-400 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500" inputMode="numeric" />
           </label>
 
           <label className="space-y-2 text-sm">
-            <span className="font-semibold text-slate-600">Current Bad Debt (%)</span>
+            <span className="font-semibold text-slate-600">Payment Disputes Per Month</span>
             <input value={currentBadDebtPct} onChange={(e) => setCurrentBadDebtPct(e.target.value)} className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-slate-900 placeholder-slate-400 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500" inputMode="numeric" />
           </label>
 
           <label className="space-y-2 text-sm">
-            <span className="font-semibold text-slate-600">Est. Bad Debt Reduction (%)</span>
+            <span className="font-semibold text-slate-600">Disputes Expected to Be Resolved (%)</span>
             <input value={badDebtReductionPct} onChange={(e) => setBadDebtReductionPct(e.target.value)} className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-slate-900 placeholder-slate-400 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500" inputMode="numeric" />
           </label>
 
           <label className="space-y-2 text-sm">
-            <span className="font-semibold text-slate-600">Average Working Capital Loan (KES)</span>
+            <span className="font-semibold text-slate-600">Not applicable</span>
             <input value={workingCapitalLoan} onChange={(e) => setWorkingCapitalLoan(e.target.value)} className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-slate-900 placeholder-slate-400 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500" inputMode="numeric" />
           </label>
 
           <label className="space-y-2 text-sm">
-            <span className="font-semibold text-slate-600">Annual Interest Rate (%)</span>
+            <span className="font-semibold text-slate-600">No lending included</span>
             <input value={annualInterestRate} onChange={(e) => setAnnualInterestRate(e.target.value)} className="w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-slate-900 placeholder-slate-400 outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500" inputMode="numeric" />
           </label>
 
@@ -192,13 +192,13 @@ export default function SavingsCalculator() {
             </div>
 
             <div>
-              <p className="text-sm text-slate-500">Reduced Bad Debt</p>
+              <p className="text-sm text-slate-500">Fewer Payment Disputes</p>
               <p className="mt-2 text-lg font-semibold text-slate-900">KES {formatKES(results.badDebtSavings)}</p>
-              <p className="text-xs text-slate-500 mt-1">Based on credit sales and bad debt reduction</p>
+              <p className="text-xs text-slate-500 mt-1">Based on clearer payment proof</p>
             </div>
 
             <div>
-              <p className="text-sm text-slate-500">Interest Cost Savings</p>
+              <p className="text-sm text-slate-500">Not Applicable</p>
               <p className="mt-2 text-lg font-semibold text-slate-900">KES {formatKES(results.interestSavings)}</p>
               <p className="text-xs text-slate-500 mt-1">From improved settlement → lower working capital need</p>
             </div>
@@ -254,24 +254,24 @@ export default function SavingsCalculator() {
                   <dd className="mt-1 text-sm text-slate-600">Monthly salary cost for the finance or reconciliation employee doing that work.</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-slate-800">Monthly Credit Sales (KES)</dt>
-                  <dd className="mt-1 text-sm text-slate-600">Sales made on credit, used to estimate bad debt exposure and recovery potential.</dd>
+                  <dt className="text-sm font-semibold text-slate-800">Average Number of Duka Payments / Month</dt>
+                  <dd className="mt-1 text-sm text-slate-600">The expected number of M-Pesa payments made through the pilot.</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-slate-800">Current Bad Debt (%)</dt>
-                  <dd className="mt-1 text-sm text-slate-600">Share of credit sales that typically become overdue or uncollectible today.</dd>
+                  <dt className="text-sm font-semibold text-slate-800">Payment Disputes Per Month</dt>
+                  <dd className="mt-1 text-sm text-slate-600">Payment disputes or reconciliation gaps that occur today.</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-slate-800">Est. Bad Debt Reduction (%)</dt>
-                  <dd className="mt-1 text-sm text-slate-600">How much of that bad debt you expect to recover with better settlement and visibility.</dd>
+                  <dt className="text-sm font-semibold text-slate-800">Disputes Expected to Be Resolved (%)</dt>
+                  <dd className="mt-1 text-sm text-slate-600">How many disputes clearer SMS and dashboard proof can resolve.</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-slate-800">Average Working Capital Loan (KES)</dt>
+                  <dt className="text-sm font-semibold text-slate-800">Not applicable</dt>
                   <dd className="mt-1 text-sm text-slate-600">The typical amount borrowed to cover inventory, payables and cash flow gaps.</dd>
                 </div>
                 <div>
-                  <dt className="text-sm font-semibold text-slate-800">Annual Interest Rate (%)</dt>
-                  <dd className="mt-1 text-sm text-slate-600">The yearly cost of that working capital loan.</dd>
+                  <dt className="text-sm font-semibold text-slate-800">No lending included</dt>
+                  <dd className="mt-1 text-sm text-slate-600">Pilot 1 does not include lending or credit.</dd>
                 </div>
                 <div>
                   <dt className="text-sm font-semibold text-slate-800">Settlement Delay (days) — Current</dt>

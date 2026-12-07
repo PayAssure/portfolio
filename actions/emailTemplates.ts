@@ -1,11 +1,10 @@
 export function companyNotificationTemplate(formData: {
-  name: string
+  applicantType: string
   company: string
-  industry: string
-  email: string
+  town: string
+  businessDescription: string
+  deliveriesPerWeek: string
   phone: string
-  reason: string
-  message: string
 }) {
   const inquiryId = `PA-${new Date().getFullYear()}${String(new Date().getMonth() + 1).padStart(2, '0')}-${Math.random().toString(36).substring(2, 8).toUpperCase()}`
   
@@ -24,18 +23,19 @@ export function companyNotificationTemplate(formData: {
                 <tr>
                   <td style="background:#0B1F3A;padding:40px;text-align:center;">
                     <img src="cid:payassure-logo" alt="PayAssure" style="width:220px;max-width:100%;height:auto;display:block;margin:0 auto;" />
-                    <h2 style="margin:32px 0 12px;color:#ffffff;font-size:28px;line-height:1.3;font-weight:700;">New Inquiry Received</h2>
-                    <p style="margin:0;color:#cbd5e1;font-size:16px;line-height:1.8;max-width:460px;margin-left:auto;margin-right:auto;">A new contact inquiry has been submitted through the PayAssure website. Review the details and determine the appropriate follow-up.</p>
+                    <h2 style="margin:32px 0 12px;color:#ffffff;font-size:28px;line-height:1.3;font-weight:700;">New Pilot 1 Application</h2>
+                    <p style="margin:0;color:#cbd5e1;font-size:16px;line-height:1.8;max-width:460px;margin-left:auto;margin-right:auto;">A new Pilot 1 application has been submitted through the PayAssure website. Review the details and follow up by phone or WhatsApp.</p>
                   </td>
                 </tr>
                 <tr>
                   <td style="padding:40px;">
                     <div style="display:inline-block;background:#dcfce7;color:#166534;padding:8px 16px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.5px;">✓ NEW WEBSITE INQUIRY</div>
-                    <h1 style="margin:24px 0 24px;font-size:34px;line-height:1.2;color:#0f172a;">From <span style="color:#1E4ED8;">${formData.name}</span></h1>
+                    <h1 style="margin:24px 0 24px;font-size:34px;line-height:1.2;color:#0f172a;">From <span style="color:#1E4ED8;">${formData.applicantType}</span></h1>
                     <p style="font-size:16px;line-height:1.9;color:#475569;margin:0 0 12px;"><strong>Company:</strong> ${formData.company}</p>
-                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0 0 12px;"><strong>Industry:</strong> ${formData.industry}</p>
-                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0 0 12px;"><strong>Reason:</strong> ${formData.reason}</p>
-                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0;"><strong>Message:</strong><br />${formData.message.replace(/\n/g, '<br />')}</p>
+                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0 0 12px;"><strong>Town:</strong> ${formData.town}</p>
+                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0 0 12px;"><strong>Supplies / sells:</strong> ${formData.businessDescription}</p>
+                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0 0 12px;"><strong>Dukas / deliveries per week:</strong> ${formData.deliveriesPerWeek}</p>
+                    <p style="font-size:16px;line-height:1.9;color:#475569;margin:0;"><strong>Application:</strong> Pilot 1</p>
                   </td>
                 </tr>
               
@@ -49,8 +49,8 @@ export function companyNotificationTemplate(formData: {
                           <td style="padding:6px 0;color:#0f172a;font-size:13px;font-weight:600;">${inquiryId}</td>
                         </tr>
                         <tr>
-                          <td style="padding:6px 0;color:#64748b;font-size:13px;">Contact Email</td>
-                          <td style="padding:6px 0;color:#0f172a;font-size:13px;font-weight:600;">${formData.email}</td>
+                          <td style="padding:6px 0;color:#64748b;font-size:13px;">Applicant Type</td>
+                          <td style="padding:6px 0;color:#0f172a;font-size:13px;font-weight:600;">${formData.applicantType}</td>
                         </tr>
                         <tr>
                           <td style="padding:6px 0;color:#64748b;font-size:13px;">Contact Phone</td>
@@ -82,7 +82,7 @@ export function companyNotificationTemplate(formData: {
                 </tr>
                 <tr>
                   <td style="padding:0 40px 40px;">
-                    <a href="mailto:${formData.email}" style="display:inline-block;background:#0B1F3A;color:#ffffff;text-decoration:none;padding:14px 24px;border-radius:12px;font-weight:600;">Reply to ${formData.name}</a>
+                    <a href="tel:${formData.phone}" style="display:inline-block;background:#0B1F3A;color:#ffffff;text-decoration:none;padding:14px 24px;border-radius:12px;font-weight:600;">Call / WhatsApp ${formData.phone}</a>
                   </td>
                 </tr>
                 <tr>

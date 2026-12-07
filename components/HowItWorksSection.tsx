@@ -1,14 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 
 const steps = [
-  { title: 'Customer Purchase', description: 'A customer initiates a purchase at retail or wholesale checkout.' },
-  { title: 'POS / ERP', description: 'Point-of-sale or ERP systems capture transaction details in real time.' },
-  { title: 'PayAssure Engine', description: 'The platform validates, splits, and routes payment flows instantly.' },
-  { title: 'Settlement Layer', description: 'Funds are prepared for settlement across manufacturers, retailers, and banks.' },
-  { title: 'Manufacturer Wallet', description: 'Manufacturers receive settlement notifications and instant balances.' },
-  { title: 'Retailer Wallet', description: 'Retailers get financed, reconciled, and ready for the next order.' },
-  { title: 'Bank Collection Engine', description: 'Banks manage repayment and monitor supply chain finance exposure.' },
-  { title: 'Reports & Analytics', description: 'Stakeholders access actionable visibility across every transaction.' },
+  { title: 'Duka Pays', description: 'Duka pays by M-Pesa to Paybill. Customer is prompted or enters their Duka Code as the Account Number.' },
+  { title: 'Trust Holds', description: 'Money settles to the NCBA Trust Account. PayAssure is technology only and cannot withdraw from the Trust.' },
+  { title: 'Supplier Gets Paid', description: 'Supplier is settled from the Trust. Both sides get SMS proof for every payment. The supplier is paid promptly.' },
 ]
 
 // How many visible full cards per breakpoint
@@ -60,12 +55,12 @@ export default function HowItWorksSection() {
   const slotWidthPercent = cardWidthPercent + GAP_PERCENT
 
   return (
-    <section id="how-it-works" className="w-full rounded-xl bg-white px-4 py-6 sm:p-10 shadow-sm border border-slate-200">
+    <section id="how-it-works" className="w-full rounded-[2rem] border border-slate-200 bg-gradient-to-br from-white to-slate-50/70 p-5 shadow-sm sm:p-8 lg:p-10">
       {/* Header */}
-      <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between mb-7 lg:mb-7">
+      <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between mb-7 lg:mb-9">
         <div>
-          <p className="text-sm uppercase tracking-[0.3em] text-blue-600 font-semibold">How It Works</p>
-          <h2 className="mt-3 text-4xl font-bold text-slate-950">Transaction flow across the supply chain</h2>
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-blue-700 sm:text-sm sm:tracking-[0.28em]">How It Works</p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Three steps, clear proof</h2>
         </div>
 
         <div className="flex items-center gap-3 lg:justify-end justify-end">
@@ -106,10 +101,10 @@ export default function HowItWorksSection() {
               >
                 {/* Card — takes up the card portion, not the full slot */}
                 <div
-                  className="rounded-3xl border border-slate-200 bg-blue-50 p-6 shadow-sm flex flex-col"
+                  className="flex flex-col rounded-2xl border border-blue-100 bg-gradient-to-br from-blue-50 to-white p-5 shadow-sm sm:p-6"
                   style={{ width: `${(cardWidthPercent / slotWidthPercent) * 100}%` }}
                 >
-                  <div className="flex h-16 w-16 items-center justify-center rounded-3xl bg-blue-600 text-lg font-semibold text-white shadow-lg">
+                  <div className="flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-600 text-lg font-semibold text-white shadow-md shadow-blue-600/20">
                     {index + 1}
                   </div>
                   <div className="mt-6 text-lg font-semibold text-slate-950">{step.title}</div>

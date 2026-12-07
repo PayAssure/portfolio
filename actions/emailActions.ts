@@ -1,14 +1,13 @@
 import path from 'path'
-import { companyNotificationTemplate, clientConfirmationTemplate } from './emailTemplates'
+import { companyNotificationTemplate } from './emailTemplates'
 
 export type ContactFormData = {
-  name: string
+  applicantType: string
   company: string
-  industry: string
-  email: string
+  town: string
+  businessDescription: string
+  deliveriesPerWeek: string
   phone: string
-  reason: string
-  message: string
 }
 
 function getSmtpConfig() {
@@ -44,32 +43,18 @@ export async function sendContactEmails(formData: ContactFormData) {
   const companyMail = {
     from: `PayAssure <${process.env.SMTP_USER}>`,
     to: process.env.COMPANY_EMAIL,
-    subject: `New inquiry from ${formData.name} • PayAssure website`,
+    subject: `New Pilot 1 application from ${formData.company} • PayAssure website`,
     html: companyNotificationTemplate(formData),
     attachments,
   }
 
-  const clientMail = {
-    from: `PayAssure <${process.env.SMTP_USER}>`,
-    to: formData.email,
-    subject: 'Thanks for contacting PayAssure — we received your inquiry',
-    html: clientConfirmationTemplate(formData),
-    attachments,
-  }
-
   const companyResult = await transporter.sendMail(companyMail)
-  const clientResult = await transporter.sendMail(clientMail)
 
   return {
     companyResult: {
       accepted: companyResult.accepted,
       rejected: companyResult.rejected,
       messageId: companyResult.messageId,
-    },
-    clientResult: {
-      accepted: clientResult.accepted,
-      rejected: clientResult.rejected,
-      messageId: clientResult.messageId,
     },
   }
 }

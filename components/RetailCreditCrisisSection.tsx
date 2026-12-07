@@ -1,40 +1,32 @@
 export default function RetailCreditCrisisSection() {
   return (
-    <section id="retail-credit-crisis" className="w-full rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-sm sm:p-10">
-      <div className="w-full mx-auto space-y-8">
-        <div className="space-y-4">
-          <p className="text-sm uppercase tracking-[0.3em] text-blue-600 font-semibold">Retail Credit Crisis</p>
-          <h2 className="text-4xl font-bold text-slate-950">The Cost of Delayed Payments</h2>
-          <p className="text-gray-600 leading-8">
-            Major retail failures in Kenya exposed the financial risks of inefficient settlement and credit management. When large retailers collapsed, manufacturers and suppliers were left waiting for billions of shillings in unpaid invoices, disrupting cash flow across the supply chain.
-          </p>
+    <section id="retail-credit-crisis" className="w-full rounded-3xl border border-slate-200 bg-slate-50 p-6 shadow-sm sm:p-10">
+      <div className="w-full">
+        <p className="text-sm font-semibold uppercase tracking-[0.32em] text-blue-600">Payment Delays</p>
+        <h2 className="mt-3 text-3xl font-bold text-slate-950 lg:text-4xl">The Cost of Cash Collections</h2>
+        <p className="mt-5 max-w-5xl text-base leading-8 text-slate-600">
+          Suppliers wait for confirmation, riders carry cash, and both parties lose time trying to prove whether a payment happened. PayAssure replaces that uncertainty with digital collection and settlement records.
+        </p>
+
+        <div className="mt-8 grid gap-4 md:grid-cols-3">
+          <article className="border-t-4 border-emerald-500 bg-white p-6 shadow-sm">
+            <h3 className="text-xl font-bold text-slate-950">Clear Payment Proof</h3>
+            <p className="mt-3 text-sm leading-7 text-slate-600">A duka gets immediate confirmation that its M-Pesa payment is recorded.</p>
+          </article>
+          <article className="border-t-4 border-blue-600 bg-white p-6 shadow-sm">
+            <h3 className="text-xl font-bold text-slate-950">One Paybill</h3>
+            <p className="mt-3 text-sm leading-7 text-slate-600">A supplier sees the duka name, amount, time, and M-Pesa reference.</p>
+          </article>
+          <article className="border-t-4 border-amber-500 bg-white p-6 shadow-sm">
+            <h3 className="text-xl font-bold text-slate-950">Less Dispute</h3>
+            <p className="mt-3 text-sm leading-7 text-slate-600">Every party can verify the payment and settlement without chasing or carrying cash.</p>
+          </article>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-3">
-          <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 className="text-2xl font-semibold text-slate-950">KSh 30 - 35.8B</h3>
-            <p className="mt-3 text-sm text-slate-600 leading-6">Estimated debt linked to the Nakumatt collapse, affecting suppliers, lenders, and other stakeholders.</p>
-          </div>
-          <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 className="text-2xl font-semibold text-slate-950">KSh 40B+</h3>
-            <p className="mt-3 text-sm text-slate-600 leading-6">Estimated supplier exposure from delayed and unpaid trade credit across Kenya's retail sector.</p>
-          </div>
-          <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-            <h3 className="text-2xl font-semibold text-slate-950">Why It Matters</h3>
-            <p className="mt-3 text-sm text-slate-600 leading-6">Without real-time visibility into settlements and receivables, businesses face increased financial risk, reduced liquidity, and slower growth.</p>
-          </div>
-        </div>
-
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 text-slate-700 shadow-sm">
-          <p className="text-base leading-7">
-            <span className="font-semibold">Kenya's retail sector has experienced billions of shillings in supplier losses due to delayed payments and retail failures.</span> PayAssure is building the infrastructure to improve settlement transparency, reduce reconciliation delays, and strengthen trust across the supply chain.
-          </p>
-        </div>
-
-        <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm">
-          <h3 className="text-2xl font-semibold text-slate-950">PayAssure helps businesses reduce settlement risk.</h3>
-          <p className="mt-4 text-slate-600 leading-7">
-            Our platform gives manufacturers, distributors, and retailers a secure way to automate collections, reconcile payments, and improve visibility into outstanding balances—helping businesses make faster, more informed financial decisions.
+        <div className="mt-6 rounded-2xl bg-slate-950 px-6 py-7 text-white sm:px-8">
+          <h3 className="text-xl font-bold sm:text-2xl">PayAssure improves collection and settlement visibility.</h3>
+          <p className="mt-3 max-w-5xl text-sm leading-7 text-slate-300 sm:text-base">
+            The platform gives suppliers and dukas a clear record of M-Pesa collections and Trust settlement activity, with no cash to carry and no missing payment arguments.
           </p>
         </div>
       </div>

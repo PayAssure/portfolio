@@ -15,7 +15,7 @@ const teamMembers: TeamMember[] = [
     role: 'CHIEF EXECUTIVE OFFICER',
     email: 'austinejefwa09@gmail.com',
     phone: '+254748 595 539',
-    bio: 'Leads PayAssure’s vision, business strategy, and partnerships, focusing on building financial infrastructure that helps manufacturers, distributors, and retailers streamline settlements and reduce credit risk.',
+    bio: 'Leads PayAssure’s vision, business strategy, and partnerships, focusing on clear M-Pesa collections and supplier settlements for suppliers and dukas.',
     image: '/austine.jpeg',
   },
   {
@@ -53,17 +53,17 @@ function getWhatsAppLink(phone: string, name: string) {
 
 export default function TeamSection() {
   return (
-    <section id="team" className="w-full rounded-xl bg-white p-10 shadow-sm border border-slate-200">
+    <section id="team" className="w-full rounded-[2rem] border border-slate-200 bg-gradient-to-br from-white to-slate-50/70 p-5 shadow-sm sm:p-8 lg:p-10">
       <div className="w-full mx-auto">
-        <div className="mb-10">
-          <p className="text-sm uppercase tracking-[0.3em] text-blue-600 font-semibold">Team</p>
-          <h2 className="mt-3 text-4xl font-bold text-slate-950">PayAssure leadership and advisers</h2>
-          <p className="mt-4 text-gray-600 leading-7 max-w-2xl">A lean leadership team guiding PayAssure’s product, technology, and market strategy with a focus on reliable finance operations for supply chain participants.</p>
+        <div className="mb-8">
+          <p className="text-xs font-semibold uppercase tracking-[0.24em] text-blue-700 sm:text-sm sm:tracking-[0.28em]">Team</p>
+          <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">PayAssure leadership and advisers</h2>
+          <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">A lean leadership team guiding PayAssure’s product, technology, and market strategy with a focus on reliable collection and settlement operations for suppliers and dukas.</p>
         </div>
 
-        <div className="grid gap-6 xl:grid-cols-2">
+        <div className="grid gap-5 xl:grid-cols-2">
           {teamMembers.map((member) => (
-            <div key={member.email} className="group overflow-hidden rounded-3xl border border-slate-200 bg-slate-50 shadow-sm transition hover:border-blue-200 hover:shadow-md">
+            <div key={member.email} className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-blue-200 hover:shadow-lg">
               <div className="grid h-full grid-cols-1 sm:grid-cols-[minmax(0,0.4fr)_minmax(0,1.6fr)]">
                 <div className="relative h-56 bg-slate-200 sm:h-auto sm:min-h-0">
                   {member.image && !member.image.toLowerCase().includes('logo') ? (

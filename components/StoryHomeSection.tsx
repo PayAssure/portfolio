@@ -1,34 +1,42 @@
 export default function StoryHomeSection() {
-    return (
-        <section id="story" className="w-full py-12 bg-gradient-to-b from-white to-slate-50">
-            <div className="mx-auto px-4">
-                <div className="rounded-2xl border border-slate-200 bg-white p-8 shadow-sm">
-                    <p className="text-xs sm:text-sm uppercase tracking-[0.32em] text-emerald-600 font-semibold">The Story Behind PayAssure</p>
-                    <h2 className="text-3xl font-bold text-blue-700 text-center">We Fix Cashflow — Not Payments</h2>
+  return (
+    <section id="story" className="w-full border-y border-slate-200 bg-gradient-to-b from-white to-slate-50 py-12 sm:py-16">
+      <div className="mx-auto w-full">
+        <div className="grid gap-8 lg:grid-cols-[1fr_1fr] lg:items-stretch lg:gap-10">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-[0.32em] text-emerald-600">The Story Behind PayAssure</p>
+            <h2 className="mt-4 text-3xl font-bold leading-tight text-blue-700 sm:text-4xl">
+              Clear payments. Clear supplier settlements.
+            </h2>
 
-                    <p className="mt-6 text-lg text-gray-700 leading-relaxed">
-                        Imagine you own a hardware store. Every day customers buy cement, paint, pipes, and steel. Money comes in — business looks good — but at the end of the month your supplier calls asking for payment and the cash is gone.
-                    </p>
-
-                    <p className="mt-4 text-lg text-gray-700 leading-relaxed">
-                        Some of the money paid salaries. Some paid rent. Some covered transport. Now you have stock to replace but no cash to pay the supplier. You delay payment. The supplier delays the next delivery. Sales slow. You borrow to restock. The cycle repeats.
-                    </p>
-
-                    <p className="mt-4 text-lg text-gray-700 leading-relaxed font-semibold text-center">
-                        The problem wasn’t that you weren’t selling — it was that supplier money became mixed with operating money.
-                    </p>
-
-                    <h3 className="mt-8 text-2xl font-semibold text-cyan-700 text-center">How PayAssure Solves It</h3>
-
-                    <p className="mt-4 text-gray-700 leading-relaxed">
-                        PayAssure changes how money flows. Instead of waiting until month-end, PayAssure automatically allocates every payment the moment a customer pays. The supplier receives their agreed share. The retailer keeps theirs. Everything is recorded. No manual calculations. No reconciliation headaches. No wondering where the supplier’s money went.
-                    </p>
-
-                    <p className="mt-4 text-gray-700 leading-relaxed font-semibold text-center">The result: predictable cashflow, consistent supplier payments, and stronger relationships instead of more debt.</p>
-
-                    <p className="mt-6 text-sm text-slate-500 text-center">PayAssure isn’t another payment app — it’s infrastructure that helps businesses keep cash flowing where it belongs.</p>
-                </div>
+            <div className="mt-8 space-y-6 text-base leading-8 text-slate-700 sm:text-lg">
+              <p>
+                Imagine you run a duka or supply stock to dukas. M-Pesa payments arrive, but cash handling and proof are still confusing. Suppliers wait and riders chase collections.
+              </p>
+              <p>
+                The duka needs instant payment proof. The supplier needs to know who paid, how much, and when. Cash creates delays, disputes, and chasing that costs both sides time.
+              </p>
+              <p className="border-l-4 border-blue-600 pl-5 font-semibold text-slate-950">
+                The problem is not lack of sales. It is the lack of clear digital collection and settlement proof.
+              </p>
             </div>
-        </section>
-    )
+          </div>
+
+          <div className="flex flex-col justify-center rounded-2xl bg-slate-950 px-6 py-8 text-white sm:px-10 lg:min-h-full">
+            <h3 className="text-xl font-bold sm:text-2xl">How PayAssure solves it</h3>
+            <p className="mt-5 leading-8 text-slate-200">
+              PayAssure gives dukas a clear M-Pesa Paybill payment route and directs funds to the designated NCBA Trust arrangement. The supplier dashboard shows payment details and settlement progress. Both sides receive payment proof.
+            </p>
+            <p className="mt-6 font-semibold text-emerald-300">
+              The result: less chasing, faster reconciliation, and clearer supplier payments.
+            </p>
+          </div>
+        </div>
+
+        <p className="mt-8 text-sm text-slate-500">
+          PayAssure is technology that helps suppliers and dukas collect and settle with clear records. It does not hold funds or provide banking services.
+        </p>
+      </div>
+    </section>
+  )
 }

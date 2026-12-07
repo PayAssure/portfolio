@@ -4,7 +4,7 @@ import { useRouter } from 'next/router'
 
 const navItems = [
   { label: 'Home', href: '/' },
-  { label: 'Problem', href: '#problem' },
+  { label: 'Who It Is For', href: '#who-is-this-for' },
   { label: 'Solution', href: '#solution' },
   { label: 'How It Works', href: '#how-it-works' },
   { label: 'Features', href: '#features' },
@@ -35,7 +35,7 @@ export default function Header() {
   }
 
   const primaryMediumNavItems = navItems.filter(({ label }) =>
-    ['Home', 'Solution', 'Investors', 'Contact'].includes(label)
+    ['Home', 'How It Works', 'Pilot 1', 'Contact'].includes(label)
   )
   const secondaryMediumNavItems = navItems.filter(
     (item) => !primaryMediumNavItems.includes(item)
@@ -66,7 +66,7 @@ export default function Header() {
             )
           ))}
           <a href="#contact" onClick={handleHashLink('#contact')} className="rounded-full bg-blue-600 px-5 py-2 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700">
-            Join the Free 90-Day Pilot
+            Apply For Pilot 1
           </a>
         </div>
 
@@ -117,7 +117,7 @@ export default function Header() {
                 setMediumMenuOpen(false)
                 handleHashLink('#contact')(event)
               }} className="mt-2 block rounded-xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 transition hover:bg-blue-700">
-                Join the Free 90-Day Pilot
+                Apply For Pilot 1
               </a>
             </nav>
           </div>
@@ -145,7 +145,7 @@ export default function Header() {
               )
             ))}
             <a href="#contact" onClick={handleHashLink('#contact')} className="block rounded-2xl bg-blue-600 px-4 py-3 text-sm font-semibold text-white shadow-lg shadow-blue-600/20 hover:bg-blue-700">
-              Join the Free 90-Day Pilot
+              Apply For Pilot 1
             </a>
           </div>
         </div>
