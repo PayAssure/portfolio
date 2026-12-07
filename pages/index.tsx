@@ -129,7 +129,7 @@ export default function Home() {
       </Head>
 
       <div className="w-full min-h-screen bg-white text-slate-900">
-        <div className="mx-auto w-full max-w-[1600px] space-y-14 px-4 pt-4 sm:space-y-16 sm:px-6 lg:space-y-20 lg:px-10 xl:px-12">
+        <div className="mx-auto w-full max-w-full space-y-14 px-4 pt-4 sm:space-y-16 sm:px-6 lg:space-y-20 lg:px-10 xl:px-12">
           <Hero />
           <StoryHomeSection />
           <TrustBanner />
