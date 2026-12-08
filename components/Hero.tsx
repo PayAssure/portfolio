@@ -1,7 +1,7 @@
 export default function Hero() {
   return (
     <section
-      className="relative isolate mt-2 min-h-[620px] w-full overflow-hidden rounded-[1.25rem] border border-slate-200 bg-cover bg-center shadow-[0_24px_70px_-40px_rgba(15,23,42,0.35)]"
+      className="relative isolate min-h-[620px] w-full overflow-hidden bg-cover bg-center"
       style={{ backgroundImage: "linear-gradient(90deg, rgba(7,18,38,0.94) 0%, rgba(7,18,38,0.78) 48%, rgba(7,18,38,0.22) 100%), url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1800&q=85')" }}
     >
       <div className="grid min-h-[620px] grid-cols-1 lg:grid-cols-[58%_42%]">
