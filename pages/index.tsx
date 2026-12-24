@@ -10,6 +10,7 @@ import ProblemSection from '../components/ProblemSection'
 import RetailCreditCrisisSection from '../components/RetailCreditCrisisSection'
 import SolutionSection from '../components/SolutionSection'
 import IndustriesSection from '../components/IndustriesSection'
+import LenderFinancingSection from '../components/LenderFinancingSection'
 import HowItWorksSection from '../components/HowItWorksSection'
 import FeaturesSection from '../components/FeaturesSection'
 import TrustIntelligenceSection from '../components/TrustIntelligenceSection'
@@ -138,6 +139,7 @@ export default function Home() {
             <ProblemSection />
             <SolutionSection />
             <IndustriesSection />
+            <LenderFinancingSection />
             <HowItWorksSection />
             <TransactionFlowSection />
             <TransactionFeeSection />
