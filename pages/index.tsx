@@ -144,12 +144,12 @@ export default function Home() {
             <TransactionFlowSection />
             <TransactionFeeSection />
             <EcosystemSection />
-            <ArchitectureSection />
+            {/* <ArchitectureSection /> */}
             <FeaturesSection />
             <TrustIntelligenceSection />
             <TrustScoreSection />
             <SecuritySection />
-            <IntegrationsSection />
+            {/* <IntegrationsSection />  */}
             <RoadmapSection />
             <AboutSection />
             <TeamSection />

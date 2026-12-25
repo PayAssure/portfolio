@@ -6,7 +6,7 @@ export default function TransactionFeeSection() {
           <p className="text-xs font-semibold uppercase tracking-[0.24em] text-blue-700 sm:text-sm sm:tracking-[0.28em]">PayAssure Fee</p>
           <h2 className="mt-3 text-3xl font-bold tracking-tight text-slate-950 sm:text-4xl">Transparent Pilot 1 settlement pricing.</h2>
           <p className="mt-4 max-w-3xl text-base leading-7 text-slate-600 sm:text-lg sm:leading-8">
-            Pilot 1 pricing is agreed with each supplier. Publish no unsupported fees or guarantees on the homepage.
+            Pricing remains 0.8% per transaction.
           </p>
         </div>
 

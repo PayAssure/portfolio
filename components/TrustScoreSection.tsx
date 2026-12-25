@@ -3,7 +3,6 @@ export default function TrustScoreSection() {
     { label: 'Less Cash Handling', icon: '📉' },
     { label: 'Clear Payment Status', icon: '💳' },
     { label: 'Payment Records', icon: '⚡' },
-    { label: 'SMS Confirmation', icon: '⭐' },
   ]
 
   return (
@@ -62,9 +61,6 @@ export default function TrustScoreSection() {
                   </p>
                   <p className="text-sm text-gray-600">
                     {benefit.label === 'Payment Records' && 'Show M-Pesa proof and Trust settlement activity'}
-                  </p>
-                  <p className="text-sm text-gray-600">
-                    {benefit.label === 'SMS Confirmation' && 'Receive payment confirmation by SMS'}
                   </p>
                 </div>
               </div>

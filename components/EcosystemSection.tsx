@@ -36,7 +36,7 @@ export default function EcosystemSection() {
             <h3 className="text-xl font-bold text-slate-950 mb-2">Dukas</h3>
             <ul className="space-y-2 text-sm text-gray-700">
               <li>✓ Immediate payment proof</li>
-              <li>✓ No cash handling</li>
+              <li>✓ No cash handling to pay suppliers</li>
               <li>✓ Real-time cash flow visibility</li>
               <li>✓ Clear supplier settlement proof</li>
             </ul>

@@ -1,9 +1,9 @@
 const roadmap = [
-  { phase: 'Phase 1', title: 'Core Settlement Platform', color: 'blue' },
-  { phase: 'Phase 2', title: 'Duka Dashboard', color: 'emerald' },
-  { phase: 'Phase 3', title: 'Supplier Settlement', color: 'amber' },
-  { phase: 'Phase 4', title: 'Additional Pilots', color: 'purple' },
-  { phase: 'Phase 5', title: 'Regional Expansion', color: 'rose' },
+  { phase: 'Phase 1', title: 'Core Settlement', color: 'blue' },
+  { phase: 'Phase 2', title: 'Internal Pilot 1', color: 'emerald' },
+  { phase: 'Phase 3', title: 'External Additional Pilot', color: 'amber' },
+  { phase: 'Phase 4', title: 'Regional Expansion', color: 'purple' },
+  { phase: 'Phase 5', title: 'Bank and Financial Institution Integration', color: 'rose' },
 ]
 
 const colorClasses = {

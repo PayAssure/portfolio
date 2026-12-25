@@ -2,7 +2,6 @@ const integrations = [
   'M-Pesa Paybill',
   'Safaricom Daraja',
   'NCBA Trust',
-  'SMS Notifications',
   'Payment Dashboard',
 ]
 
